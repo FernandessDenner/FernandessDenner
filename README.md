@@ -1,8 +1,8 @@
 <!-- Apresentação -->
 <img src="https://readme-typing-svg.demolab.com?font=Arial+Black&size=25&duration=3000&pause=1000&color=0067FF&width=435&lines=Ol%C3%A1%2C+me+chamo+Denner+!+%F0%9F%95%B7%EF%B8%8F+++++++++++++++;Sejam+bem+vindos+ao+perfil+!++++++++++++++++++++++++++;Desenvolvimento+de+Sistemas;Ingl%C3%AAs+Intermedi%C3%A1rio+Superior;RH%2C+Marketing%2C+Log%C3%ADstica;Gest%C3%A3o+Empresarial">
-<p> Estudante e Desenvolvedor <p>
-<p> Experiência em IA e dev <p>
-<p> Atualmente estudo Desenvolvimento de Sistemas no SENAI, também faço Inglês Nível Avançado no CNA e tenho curso finalizado na Faculdade Anhanguera: Gestão Empresarial, Logística, Recursos Humanos e Marketing Digital. </p>
+<p> Student and Developer <p>
+<p> AI and Dev experience <p>
+<p> Currently pursuing a program in Systems Development at SENAI and an advanced-level English course at CNA; holds completed coursework from Faculdade Anhanguera in Business Management, Logistics, Human Resources, and Digital Marketing. </p>
 
 --- 
 
@@ -18,7 +18,7 @@
 --- 
 
 <!-- Pacman --> 
-Minhas Contribuições 🎮🕹️👾
+My Contributions 🎮🕹️👾
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FernandessDenner/FernandessDenner/output/pacman-contribution-graph-dark.svg">
@@ -35,7 +35,7 @@ Minhas Contribuições 🎮🕹️👾
 </br> 
 
 <p align="center">
-  Obrigada por visitar meu perfil ! 
+  Thank you for visiting my profile ! 
 </p>
 
 
